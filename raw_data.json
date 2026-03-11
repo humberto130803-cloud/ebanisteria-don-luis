@@ -1,0 +1,33 @@
+{
+  "google": {
+    "name": "Ebanisteria Don Luis",
+    "category": "Ebanista",
+    "address": "3H89+2CQ, Av. José María Torrijos, Panamá, Provincia de Panamá",
+    "phone": "6532-1133",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 7 a.m. a 6 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "David Liberato\nLocal Guide · 55 opiniones · 216 fotos",
+        "stars": "5",
+        "text": "Su dueño es calidad de persona"
+      },
+      {
+        "name": "David Liberato\nLocal Guide · 55 opiniones · 216 fotos",
+        "stars": "5",
+        "text": "Su dueño es calidad de persona"
+      }
+    ],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T09:48:07.362392"
+}

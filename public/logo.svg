@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#2D5016" stroke="#C8860A" stroke-width="4"/>
+  <!-- Tree trunk -->
+  <rect x="93" y="110" width="14" height="50" rx="3" fill="#8B5E3C"/>
+  <!-- Tree canopy -->
+  <ellipse cx="100" cy="95" rx="42" ry="55" fill="#4A7A20"/>
+  <ellipse cx="100" cy="88" rx="36" ry="48" fill="#3D8A1A"/>
+  <!-- Wood grain lines on trunk -->
+  <line x1="97" y1="115" x2="97" y2="155" stroke="#6B4528" stroke-width="1.5"/>
+  <line x1="103" y1="115" x2="103" y2="155" stroke="#6B4528" stroke-width="1.5"/>
+  <!-- Chisel/tool accent -->
+  <path d="M 58 130 L 75 113 L 80 118 L 63 135 Z" fill="#C8860A"/>
+  <rect x="74" y="108" width="8" height="3" rx="1" fill="#E8A020" transform="rotate(-45 78 110)"/>
+  <!-- Text: DL initials -->
+  <text x="100" y="72" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="28" fill="#F5F0E8" letter-spacing="2">DL</text>
+</svg>
